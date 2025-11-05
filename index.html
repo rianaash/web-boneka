@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RumahBoneka</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        body {
+             font-family: "Poppins", sans-serif;
+             background-color: #FFF6E3;
+        }
+
+        .floating {
+            animation: float 6s ease-in-out;
+        }
+
+        @keyframes float {
+            0%, 100% {transform: translateY(o);}
+            50% {transform: translateY(-15px);}
+        }
+
+        .btn-primary {
+            background-color: #FFF6E3;
+        }
+
+        .btn-primary:hover {
+            background-color: #FFCCEA;
+        }
+
+        .newsletter-bg {
+            background-color: #FFCCEA;
+        }
+
+        .form-input {
+            background-color: #FFCCEA;
+            color: #715A5A;
+        }
+        
+        .form-input::placeholder {
+            color: #715A5A;
+            opacity: 0.7;
+        }
+
+        .text-coklat{
+            color: #715A5A;
+        }
+    </style>
+</head>
+<body>
+    <!-- header/navigation -->
+     <header class="bg-[#FFCCEA] shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center">
+                <div class="w-13 h-13 bg-[#FFCCEA] rounded-xl flex items-center justify-center">
+                    <i class="fas fa-paw text-coklat text-4xl"></i>
+                </div>
+            </div>
+
+            <nav class="hidden md:flex space-x-4">
+                <a href="#hero" class="text-[#715A5A] hover:text-black transition font-semibold text-2xl">Home</a>
+                <a href="#products" class="text-[#715A5A] hover:text-black transition font-semibold text-2xl">Collection</a>
+                <a href="#category" class="text-[#715A5A] hover:text-black transition font-semibold text-2xl">Category</a>
+                <a href="#" class="text-[#715A5A] hover:text-black transition font-semibold text-2xl">About Us</a>
+                <a href="#" class="text-[#715A5A] hover:text-black transition font-semibold text-2xl">Contact</a>
+            </nav>
+
+            <div class="flex items-center space-x-4">
+                <button class="text-coklat hover:text-black transition text-2xl">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+                <button class="text-coklat hover:text-black transition text-2xl">
+                   <i class="fa-solid fa-cart-shopping"></i>
+                </button>
+                <button class="text-coklat hover:text-black transition text-2xl">
+                   <i class="fa-solid fa-user"></i>
+                </button>
+            </div>
+        </div>
+     </header>
+
+     <!-- hero section -->
+      <section id="hero" class="py-16 md:py-24">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <h1 class="text-4xl md:text-5xl font-bold text-coklat mb-6">Temukan Boneka Lucu untuk Koleksi dan Hadiah</h1>
+                <p class="text-lg text-coklat mb-8">Boneka-boneka terbaru dengan kualitas terbaik dan harga terjangkau. Dijamin membuat hari Anda lebih ceria!</p>
+                <div class="flex space-x-4">                   
+                    <button class="border-2 border-text-coklat bg-[#BFECFF] text-coklat px-6 py-3 rounded-lg font-semibold hover:bg-[#FFCCEA] transition">Buy Now</button>
+                    <button class="border-2 border-text-coklat bg-[#BFECFF] text-coklat px-6 py-3 rounded-lg font-semibold hover:bg-[#FFCCEA] transition">Collection</button>                    
+                </div>
+            </div>
+
+            <div class="md:w-1/2 flex justify-center">
+                <div class="relative">
+                    <img src="images/pink.png" alt="gambar" class="relative z-10 floating">
+                </div>
+            </div>
+        </div>
+      </section>
+
+    <!-- Featured Products -->
+    <section id="products" class="py-16 bg-[#CDC1FF]">
+        <div class="container mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <h2 class="text-3xl font-bold text-coklat mb-4">Boneka Terpopuler</h2>
+                <p class="text-coklat">Boneka-boneka paling dicari dan diminati oleh kolektor kami.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-[#FFCCEA] rounded-xl overflow-hidden shadow-md hover:shadow-xl transition">
+                    <div class="h-56 flex items-center justify-center">
+                        <img src="images/kelinci.png" alt="Boneka Kelinci" class="h-44 w-44 object-contain floating">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-coklat mb-2">Boneka Kelinci</h3>
+                        <p class="text-coklat mb-4">Boneka kelinci lembut dengan telinga panjang.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-lg font-bold text-coklat">Rp 129.000</span>
+                            <button class="btn-primary px-4 py-2 rounded-lg">+ Keranjang</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-[#FFCCEA] rounded-xl overflow-hidden shadow-md hover:shadow-xl transition">
+                    <div class="h-56 flex items-center justify-center">
+                        <img src="images/beruang.png" alt="Boneka Beruang" class="h-44 w-44 object-contain floating">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-coklat mb-2">Boneka Beruang</h3>
+                        <p class="text-coklat mb-4">Beruang coklat lembut dengan pita merah.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-lg font-bold text-coklat">Rp 149.000</span>
+                            <button class="btn-primary px-4 py-2 rounded-lg">+ Keranjang</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-[#FFCCEA] rounded-xl overflow-hidden shadow-md hover:shadow-xl transition">
+                    <div class="h-56 flex items-center justify-center">
+                        <img src="images/kucing.png" alt="Boneka Kucing" class="h-44 w-44 object-contain floating">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-coklat mb-2">Boneka Kucing</h3>
+                        <p class="text-coklat mb-4">Kucing abu-abu dengan mata besar menggemaskan.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-lg font-bold text-coklat">Rp 99.000</span>
+                            <button class="btn-primary px-4 py-2 rounded-lg">+ Keranjang</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-[#FFCCEA] rounded-xl overflow-hidden shadow-md hover:shadow-xl transition">
+                    <div class="h-56 flex items-center justify-center">
+                        <img src="images/fox.png" alt="Boneka Rubah" class="h-44 w-44 object-contain floating">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-coklat #mb-2">Boneka Rubah</h3>
+                        <p class="text-coklat mb-4">Rubah oren lucu dengan ekor yang lebat.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-lg font-bold text-coklat">Rp 139.000</span>
+                            <button class="btn-primary px-4 py-2 rounded-lg">+ Keranjang</button>
+                        </div>
+                    </div>
+                </div>
+            </div>         
+            <div class="text-center mt-12">
+                <button class="bg-[#FFF6E3] text-coklat px-8 py-3 rounded-lg font-semibold hover:bg-[#BFECFF] transition">Lihat Semua Boneka</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- categories section -->
+    <section id="category" class="py-16 bg-[#BFECFF]">
+        <div class="container mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <h2 class="text-3xl font-bold text-coklat mb-4">Categories</h2>
+                <p class="text-coklat">Find your favorite doll by category.</p>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="bg-[#FFF6E3] rounded-xl p-6 text-center shadow-md hover:shadow-xl transition">
+                    <div class="w-16 h-16 bg-[#BFECFF] rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-paw text-coklat text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-coklat">Hewan Darat</h3>
+                </div>
+                
+                <div class="bg-[#FFF6E3] rounded-xl p-6 text-center shadow-md hover:shadow-xl transition">
+                    <div class="w-16 h-16 bg-[#BFECFF] rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-fish text-coklat text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-coklat">Hewan Laut</h3>
+                </div>
+                
+                <div class="bg-[#FFF6E3] rounded-xl p-6 text-center shadow-md hover:shadow-xl transition">
+                    <div class="w-16 h-16 bg-[#BFECFF] rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-feather text-coklat text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-coklat">Hewan Terbang</h3>
+                </div>
+                
+                <div class="bg-[#FFF6E3] rounded-xl p-6 text-center shadow-md hover:shadow-xl transition">
+                    <div class="w-16 h-16 bg-[#BFECFF] rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-dragon text-coklat text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-coklat">Fantasi</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- newsletter section -->
+    <section class="newsletter-bg py-16 text-coklat">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-3xl font-bold mb-4">Dapatkan Info Promo Spesial</h2>
+                <p class="mb-8">Berlangganan newsletter kami untuk mendapatkan informasi tentang produk baru dan penawaran khusus.</p>
+                
+                <form class="flex flex-col md:flex-row gap-4">
+                    <input type="email" placeholder="Alamat email Anda" class="form-input border-2 px-4 py-3 rounded-lg flex-grow" required>
+                    <button type="submit" class="btn-primary px-6 py-3 rounded-lg font-semibold">Berlangganan</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- footer -->
+       <footer class="bg-[#fffffe] py-12 text-[#594a4e]">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-6">
+                        
+                            <i class="fas fa-paw text-coklat text-4xl"></i>
+                    
+                        <span class="ml-3 text-xl font-bold text-coklat">RumahBoneka</span>
+                    </div>
+                    <p class="mb-4">Menyediakan boneka-boneka lucu dan menggemaskan untuk koleksi dan hadiah.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-[#594a4e] hover:text-[#ff8ba7] transition"><i class="fab fa-instagram text-xl"></i></a>
+                        <a href="#" class="text-[#594a4e] hover:text-[#ff8ba7] transition"><i class="fab fa-facebook text-xl"></i></a>
+                        <a href="#" class="text-[#594a4e] hover:text-[#ff8ba7] transition"><i class="fab fa-twitter text-xl"></i></a>
+                        <a href="#" class="text-[#594a4e] hover:text-[#ff8ba7] transition"><i class="fab fa-tiktok text-xl"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold text-coklat mb-6">Toko</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="hover:text-[#ff8ba7] transition">Produk Baru</a></li>
+                        <li><a href="#" class="hover:text-[#ff8ba7] transition">Boneka Terpopuler</a></li>
+                        <li><a href="#" class="hover:text-[#ff8ba7] transition">Diskon Spesial</a></li>
+                        <li><a href="#" class="hover:text-[#ff8ba7] transition">Koleksi Edisi Terbatas</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold text-coklat mb-6">Bantuan</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="hover:text-[#ff8ba7] transition">Cara Berbelanja</a></li>
+                        <li><a href="#" class="hover:text-[#ff8ba7] transition">Pengiriman</a></li>
+                        <li><a href="#" class="hover:text-[#ff8ba7] transition">Pembayaran</a></li>
+                        <li><a href="#" class="hover:text-[#ff8ba7] transition">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold text-coklat mb-6">Kontak</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 mr-3 text-[#ff8ba7]"></i>
+                            <span>Jl. Boneka Lucu No. 123, Kota Bahagia</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-phone mt-1 mr-3 text-[#ff8ba7]"></i>
+                            <span>+62 123 456 7890</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-envelope mt-1 mr-3 text-[#ff8ba7]"></i>
+                            <span>hello@RumahBoneka.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-[#facee7] mt-12 pt-8 text-center">
+                <p>&copy; 2023 RumahBoneka. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+</body>
+</html>

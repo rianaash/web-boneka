@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>reviewbook</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libertinus+Serif+Display&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+</head>
+
+<style>
+    .huruf{font-family: "Outfit", sans-serif;}
+</style>
+
+<body class="huruf">
+    <!-- nav -->
+   <div class="max-w-full mx-auto px-4 flex justify-center items-center py-3">
+  <ul class="flex gap-6">
+    <li class="text-[#463C7480] hover:text-[#463C74]"><a href="#home">Home</a></li>
+    <li class="text-[#463C7480] hover:text-[#463C74]"><a href="#best">BestSeller</a></li>
+    <li class="text-[#463C7480] hover:text-[#463C74]"><a href="#category">Category</a></li>
+    <li class="text-[#463C7480] hover:text-[#463C74]"><a href="#community">Community</a></li>
+    <li class="text-[#463C7480] hover:text-[#463C74]"><a href="#blog">Blog</a></li>
+  </ul>
+</div>
+
+    <!-- hero -->
+<section id="#home" class="max-w-6xl mx-auto my-10 rounded-xl overflow-hidden shadow-lg">
+    <div class="flex flex-col md:flex-row items-center justify-between bg-cover bg-center p-20"
+         style="background-image: url('images/');">
+      
+      <!-- Teks hero -->
+      <div class="md:w-1/2 text-center md:text-left space-y-4">
+        <h2 class="text-3xl font-bold text-[#463C74]">Book is a<br>window to the world</h2>
+        <p class="text-gray-700">wake up your dream by reading a book every day</p>
+        <a href="#"
+           class="inline-block px-6 py-3 bg-[#B4D51E] text-white font-semibold rounded-lg shadow hover:bg-lime-600 transition">
+          Read Now
+        </a>
+      </div>
+
+      <!-- Gambar hero -->
+      <div class="md:w-1/2 mt-6 md:mt-0 flex justify-center">
+        <img src="image/girls.png" alt="girl reading book" class="w-80">
+      </div>
+    </div>
+  </section>
+
+    <!-- Popular Now -->
+      <section id="best" class="max-w-7xl mx-auto px-6 py-10">
+    <div class="flex items-center justify-between mb-6">
+      <h2 class="text-2xl font-bold text-[#463C74]">Latest Books</h2>
+      <a href="#" class="text-sm text-gray-600 hover:bg-[#463C74]">View All</a>
+      
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+      
+      <!-- Book Card -->
+
+       <!-- 1 -->
+      <div class="bg-white rounded-xl shadow hover:shadow-lg transition p-6">
+        <img src="image/selena.png" alt="The Compound Effect" class="rounded-md mb-4">
+        <h3 class="font-semibold">selena</h3>
+        <p class="text-sm text-gray-500">Tere liye</p>
+        <div class="flex items-center text-yellow-400 text-sm my-2">
+          ★★★★☆
+        </div>
+        <div class="flex items-center space-x-2 text-xs text-gray-500">
+          <img src="image/andre.png" class="w-6 h-6 rounded-full">
+          <span>Andre Syak • 1 week ago</span>
+        </div>
+      </div>
+      <!-- 2 -->
+      <div class="bg-white rounded-xl shadow hover:shadow-lg transition p-4">
+        <img src="image/habiits.png" alt="Atomic Habits" class="rounded-md mb-4">
+        <h3 class="font-semibold">How To Master Your Habits</h3>
+        <p class="text-sm text-gray-500">Felix Y Siauw</p>
+        <div class="flex items-center text-yellow-400 text-sm my-2">
+          ★★★★☆
+        </div>
+        <div class="flex items-center space-x-2 text-xs text-gray-500">
+          <img src="image/john.png" class="w-6 h-6 rounded-full">
+          <span>jhon lucas• 5 days ago</span>
+        </div>
+      </div>
+      <!-- 3 -->
+      <div class="bg-white rounded-xl shadow hover:shadow-lg transition p-4">
+        <img src="image/bintang.png" alt="Atomic Habits" class="rounded-md mb-4">
+        <h3 class="font-semibold">Bintang</h3>
+        <p class="text-sm text-gray-500">Tere lite</p>
+        <div class="flex items-center text-yellow-400 text-sm my-2">
+          ★★★★☆
+        </div>
+        <div class="flex items-center space-x-2 text-xs text-gray-500">
+          <img src="image/ade.png" class="w-6 h-6 rounded-full">
+          <span>Ade Barkah • 6 months ago</span>
+        </div>
+      </div>
+      <!-- 4 -->
+      <div class="bg-white rounded-xl shadow hover:shadow-lg transition p-4">
+        <img src="image/simon.png" alt="Atomic Habits" class="rounded-md mb-4">
+        <h3 class="font-semibold">Star With My</h3>
+        <p class="text-sm text-gray-500">Felix Y Siauw</p>
+        <div class="flex items-center text-yellow-400 text-sm my-2">
+          ★★★★☆
+        </div>
+        <div class="flex items-center space-x-2 text-xs text-gray-500">
+          <img src="image/ryan.png" class="w-6 h-6 rounded-full">
+          <span>Ryan Dewa • 3 months ago</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+    <!-- Latest Books-->
+      <section id="category" class="max-w-7xl mx-auto px-6 py-10">
+    <div class="flex items-center justify-between mb-6">
+      <h2 class="text-2xl font-bold text-[#463C74]">Latest Books</h2>
+      <a href="#" class="text-sm text-gray-600 hover:bg-[#463C74]">View All</a>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+      
+      <!-- Book Card -->
+       <!-- 1 -->
+      <div class="bg-white rounded-xl shadow hover:shadow-lg transition p-4">
+        <img src="image/darren.png" alt="The Compound Effect" class="rounded-md mb-4">
+        <h3 class="font-semibold">The Compound Effect</h3>
+        <p class="text-sm text-gray-500">Darren Hardy</p>
+        <div class="flex items-center text-yellow-400 text-sm my-2">
+          ★★★★☆
+        </div>
+        <div class="flex items-center space-x-2 text-xs text-gray-500">
+          <img src="image/andre.png" class="w-6 h-6 rounded-full">
+          <span>Andre Syak • 1 week ago</span>
+        </div>
+      </div>
+      <!-- 2 -->
+      <div class="bg-white rounded-xl shadow hover:shadow-lg transition p-4">
+        <img src="image/building.png" alt="Atomic Habits" class="rounded-md mb-4">
+        <h3 class="font-semibold">Build A Story Brand</h3>
+        <p class="text-sm text-gray-500">Donald Miller</p>
+        <div class="flex items-center text-yellow-400 text-sm my-2">
+          ★★★★☆
+        </div>
+        <div class="flex items-center space-x-2 text-xs text-gray-500">
+          <img src="image/john.png" class="w-6 h-6 rounded-full">
+          <span>jhon lucas• 5 days ago</span>
+        </div>
+      </div>
+      <!-- 3 -->
+      <div class="bg-white rounded-xl shadow hover:shadow-lg transition p-4">
+        <img src="image/crushing it.png" alt="Atomic Habits" class="rounded-md mb-4">
+        <h3 class="font-semibold">Crushing IT</h3>
+        <p class="text-sm text-gray-500">Gary Vaynerchuck</p>
+        <div class="flex items-center text-yellow-400 text-sm my-2">
+          ★★★★☆
+        </div>
+        <div class="flex items-center space-x-2 text-xs text-gray-500">
+          <img src="image/ade.png" class="w-6 h-6 rounded-full">
+          <span>Ade Barkah • 6 months ago</span>
+        </div>
+      </div>
+      <!-- 4 -->
+      <div class="bg-white rounded-xl shadow hover:shadow-lg transition p-4">
+        <img src="image/atomic.png" alt="Atomic Habits" class="rounded-md mb-4">
+        <h3 class="font-semibold">Atomic Habits</h3>
+        <p class="text-sm text-gray-500">James Clear</p>
+        <div class="flex items-center text-yellow-400 text-sm my-2">
+          ★★★★☆
+        </div>
+        <div class="flex items-center space-x-2 text-xs text-gray-500">
+          <img src="image/ryan.png" class="w-6 h-6 rounded-full">
+          <span>Ryan Dewa • 3 months ago</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+ 
+
+    <!-- recomended book -->
+     <section id="community" class="max-w-5xl mx-auto my-10 rounded-2xl shadow-lg overflow-hidden">
+    <div class="flex flex-col items-center justify-center text-center bg-cover bg-center py-40 px-6"
+         style="background-image: url('image/background.png');">
+      
+      <!-- Judul -->
+      <h2 class="text-2xl md:text-3xl font-bold text-[#463C74] mb-6">
+        Recommended books <br> from you to review
+      </h2>
+
+      <!-- Form -->
+      <form class="flex w-full max-w-md">
+        <input type="text" placeholder="write your recommendation"
+               class="flex-grow px-4 py-3 bg-gray-100 rounded-l-md focus:outline-none">
+        <button type="submit"
+                class="bg-[#B4D51E] hover:bg-lime-600 text-white font-semibold px-6 py-3 rounded-r-md">
+          Submit
+        </button>
+      </form>
+
+    </div>
+      </section>
+
+
+    <!-- riview -->
+    <section id="blog" class="max-w-6xl mx-auto px-6 py-12">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      
+      <!-- Card 1 -->
+      <div class="relative border border-lime-400 rounded-lg p-6 text-center bg-white shadow-sm">
+        <!-- Foto -->
+        <img src="image/eka.png" alt="Eka Ardilah"
+             class="w-16 h-16 rounded-full mx-auto -mt-12  shadow">
+        <!-- Quote -->
+        <div class="absolute top-4 right-4 text-lime-500 text-7xl font-bold w-16 h-12 rounded-full mx-auto -mt-10">❞</div>
+        <h3 class="mt-4 font-semibold text-gray-800">Eka Ardilah</h3>
+        <p class="mt-2 text-gray-500 text-sm">
+          I feel very helpful with all the books provided, so I do my job easily and happily
+        </p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="relative border border-lime-400 rounded-lg p-6 text-centershadow-sm">
+        <img src="image/hazar.png" alt="Hazar Hamzah"
+             class="w-16 h-16 rounded-full mx-auto -mt-12  shadow">
+        <div class="absolute top-4 right-4 text-lime-500 text-7xl font-bold w-16 h-12 rounded-full mx-auto -mt-10">❞</div>
+        <h3 class="mt-4 ml-22 font-semibold text-gray-800 r">Hazar Hamzah</h3>
+        <p class="mt-2 text-gray-500 text-sm">
+          Thank you. Many good books to accompany everyday
+        </p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="relative border border-lime-400 rounded-lg p-6 text-center bg-white shadow-sm">
+        <img src="image/khairunnisa.png" alt="Khoerunnisa"
+             class="w-16 h-16 rounded-full mx-auto -mt-12  shadow">
+        <div class="absolute top-4 right-4 text-lime-500 text-7xl font-bold w-16 h-12 rounded-full mx-auto -mt-10">❞</div>
+        <h3 class="mt-4 font-semibold text-gray-800">Khoerunnisa</h3>
+        <p class="mt-2 text-gray-500 text-sm">
+          Thanks team, many recommended books for me to read
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+
+    <!-- footer -->
+    
+<footer class="bg-[#FAF6E8] text-gray-700 py-10">
+  <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 px-6">
+
+    <!-- Logo + Deskripsi -->
+    <div>
+      <h2 class="text-xl font-bold">
+        <span class="text-purple-600">Review</span><span class="text-green-600">Book</span>
+      </h2>
+      <p class="mt-2 text-sm">Is the best place to review a book.</p>
+    </div>
+
+    <!-- Navigation -->
+    <div>
+      <h3 class="font-semibold mb-3">Navigation</h3>
+      <ul class="space-y-1 text-sm">
+        <li><a href="#" class="hover:underline">Home</a></li>
+        <li><a href="#" class="hover:underline">Bookseller</a></li>
+        <li><a href="#" class="hover:underline">Category</a></li>
+        <li><a href="#" class="hover:underline">Community</a></li>
+        <li><a href="#" class="hover:underline">Blog</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="font-semibold mb-3">Company</h3>
+      <ul class="space-y-1 text-sm">
+        <li>admin@reviewbook.com</li>
+        <li>Jln. Stiabudhi No. 193</li>
+        <li>Bandung, Indonesia</li>
+      </ul>
+      <div class="mt-20 pace-x-3  text-green-500">
+        <a href="#"><i class="fa-brands fa-instagram text-xl"></i></a>
+        <a href="#"><i class="fa-brands fa-facebook text-xl"></i></a>
+      </div>
+    </div>
+    
+  <div class="text-xs text-gray-500 mt-2 px-6">
+    © 2021 ReviewBook. All rights reserved.
+    
+  </div>
+</footer>
+
+</body>
+</html>
